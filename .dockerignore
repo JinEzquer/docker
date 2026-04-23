@@ -1,0 +1,13 @@
+.git
+.github
+.idea
+.vscode
+
+var
+vendor
+node_modules
+
+Dockerfile
+docker-compose.yml
+docker-compose.yaml
+

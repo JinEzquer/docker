@@ -9,6 +9,7 @@ use Symfony\Component\Routing\Attribute\Route;
 
 class DashboardController extends AbstractController
 {
+    #[Route('/', name: 'app_home')]
     #[Route('/dashboard', name: 'app_dashboard')]
     public function index(): Response
     {
